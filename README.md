@@ -31,11 +31,6 @@ Ang 是一个 Android APK 授权注入与卡密生成工具。项目包含两个
     <td><img src="./UI/ui3.jpg" alt="验证界面预览 03" width="170" /></td>
     <td><img src="./UI/ui4.jpg" alt="验证界面预览 04" width="170" /></td>
     <td><img src="./UI/ui5.jpg" alt="验证界面预览 05" width="170" /></td>
-    <td><img src="./UI/ui6.jpg" alt="验证界面预览 06" width="170" /></td>
-    <td><img src="./UI/ui7.jpg" alt="验证界面预览 07" width="170" /></td>
-    <td><img src="./UI/ui8.jpg" alt="验证界面预览 08" width="170" /></td>
-    <td><img src="./UI/ui9.jpg" alt="验证界面预览 09" width="170" /></td>
-    <td><img src="./UI/ui10.jpg" alt="验证界面预览 10" width="170" /></td>
   </tr>
   <tr>
     <td align="center">预览 01</td>
@@ -43,6 +38,18 @@ Ang 是一个 Android APK 授权注入与卡密生成工具。项目包含两个
     <td align="center">预览 03</td>
     <td align="center">预览 04</td>
     <td align="center">预览 05</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td><img src="./UI/ui6.jpg" alt="验证界面预览 06" width="170" /></td>
+    <td><img src="./UI/ui7.jpg" alt="验证界面预览 07" width="170" /></td>
+    <td><img src="./UI/ui8.jpg" alt="验证界面预览 08" width="170" /></td>
+    <td><img src="./UI/ui9.jpg" alt="验证界面预览 09" width="170" /></td>
+    <td><img src="./UI/ui10.jpg" alt="验证界面预览 10" width="170" /></td>
+  </tr>
+  <tr>
     <td align="center">预览 06</td>
     <td align="center">预览 07</td>
     <td align="center">预览 08</td>
